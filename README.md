@@ -11,6 +11,7 @@
 * [Макет в Figma (Документация)](https://github.com/sx9ish/teacher-dashboard/blob/main/docs/layout-documentation.md)
 * [Ссылка на макет в Figma](https://www.figma.com/design/7GncI4AHXUuCnfUbOSSZHu/Untitled?node-id=0-1&t=l4enSqEncEshXRlG-1)
 * [Окна валидации](https://github.com/sx9ish/teacher-dashboard/blob/dev/docs/validation-modal.md)
+* [Презентация проекта](https://docs.google.com/presentation/d/1sDaaTqiSHNY2v-mqPByCtBfvTqN5hjzeO0JXd1KUQ7I/edit?slide=id.h6ae84087bb76559a_0_26#slide=id.h6ae84087bb76559a_0_26)
 
 ## Основные функции
 
