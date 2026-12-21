@@ -9,8 +9,8 @@
 * [Анализ целевой аудитории (ЦА)](./docs/audience-analysis.md)
 * [Карта сайта (Figma)](https://www.figma.com/design/t3DUiKid5Xk3miOhgKVYzP/dashboard-sitemap?node-id=0-1&t=25M7rAPdVH1nteb3-1)
 * [Макет в Figma (Документация)](https://github.com/sx9ish/teacher-dashboard/blob/main/docs/layout-documentation.md)
-* [Ссылка на макет в Figma](https://www.figma.com/design/7GncI4AHXUuCnfUbOSSZHu/Untitled?node-id=0-1&t=l4enSqEncEshXRlG-1)
 * [Окна валидации (Документация)](https://github.com/sx9ish/teacher-dashboard/blob/dev/docs/validation-modal.md)
+* [Ссылка на Макет в Figma](https://www.figma.com/design/7GncI4AHXUuCnfUbOSSZHu/Untitled?node-id=0-1&t=l4enSqEncEshXRlG-1)
 * [Презентация проекта](https://docs.google.com/presentation/d/1sDaaTqiSHNY2v-mqPByCtBfvTqN5hjzeO0JXd1KUQ7I/edit?slide=id.h6ae84087bb76559a_0_26#slide=id.h6ae84087bb76559a_0_26)
 
 ## Основные функции
